@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A chic restaurant and travel blog featuring the best dining experiences and destinations around the world">
+  <title>Gourmet Journeys | Restaurant & Travel Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="index.html">
+          <svg class="logo-icon" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1"/>
+            <circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-width="0.5"/>
+            <line x1="20" y1="4" x2="20" y2="36" stroke="currentColor" stroke-width="1"/>
+            <line x1="4" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="1"/>
+          </svg>
+          <span class="logo-text">Gourmet Journeys</span>
+        </a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="#" class="nav-link" id="search-toggle">🔍 Search</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-number">01</span>
+        <span class="badge-text">Travel • Food • Experiences</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line title-line-1">Discover</span>
+        <span class="title-line title-line-2">Extraordinary</span>
+        <span class="title-line title-line-3">Dining & Destinations</span>
+      </h1>
+      <p class="hero-subtitle">Curated restaurants, hidden gems, and unforgettable journeys across the world</p>
+      <div class="hero-buttons">
+        <a href="#featured" class="btn btn-primary">Explore Destinations</a>
+        <a href="about.html" class="btn btn-secondary">About Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="parallax-layer parallax-layer-1"></div>
+      <div class="parallax-layer parallax-layer-2"></div>
+    </div>
+  </header>
+
+  <main class="content-container">
+    <!-- Featured Section -->
+    <section id="featured" class="section featured-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Featured</span>
+          <h2 class="section-title">Curated Experiences</h2>
+        </div>
+        
+        <div class="featured-grid">
+          <article class="featured-card featured-card-1">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4e?w=800&q=80" alt="Modern restaurant interior" class="card-image" loading="lazy">
+              <div class="card-category">Restaurant</div>
+            </div>
+            <div class="card-content">
+              <div class="card-meta">
+                <span class="meta-item">Paris, France</span>
+                <span class="meta-separator">•</span>
+                <span class="meta-item">October 2024</span>
+              </div>
+              <h3 class="card-title">
+                <a href="#">L'Ami Jean: Where Paris Meets the Mediterranean Soul</a>
+              </h3>
+              <p class="card-excerpt">A culinary journey through Marseille's vibrant flavors, reimagined with Parisian elegance...</p>
+              <div class="card-author">
+                <span>By <strong>Alexandra</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-card featured-card-2">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80" alt="Italian restaurant" class="card-image" loading="lazy">
+              <div class="card-category">Restaurant</div>
+            </div>
+            <div class="card-content">
+              <div class="card-meta">
+                <span class="meta-item">Milan, Italy</span>
+                <span class="meta-separator">•</span>
+                <span class="meta-item">November 2024</span>
+              </div>
+              <h3 class="card-title">
+                <a href="#">Osteria Francescana: Three Michelin Stars of Italy</a>
+              </h3>
+              <p class="card-excerpt">Witnessing the genius of Massimo Bottura and experiencing culinary artistry at its finest...</p>
+              <div class="card-author">
+                <span>By <strong>Alexandra</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-card featured-card-3">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Mountain destination" class="card-image" loading="lazy">
+              <div class="card-category">Travel</div>
+            </div>
+            <div class="card-content">
+              <div class="card-meta">
+                <span class="meta-item">Swiss Alps</span>
+                <span class="meta-separator">•</span>
+                <span class="meta-item">December 2024</span>
+              </div>
+              <h3 class="card-title">
+                <a href="#">The Hidden Villages of the Swiss Alps</a>
+              </h3>
+              <p class="card-excerpt">Beyond the ski resorts: discovering authentic Alpine villages and their traditional cuisine...</p>
+              <div class="card-author">
+                <span>By <strong>Alexandra</strong></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories-section">
+      <div class="container">
+        <div class="categories-header">
+          <h2 class="section-title">Explore by Category</h2>
+        </div>
+        <div class="categories-grid">
+          <a href="#" class="category-card">
+            <div class="category-icon">🍽️</div>
+            <h3>Restaurant Reviews</h3>
+            <p class="category-count">45 places</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon">✈️</div>
+            <h3>Travel Guides</h3>
+            <p class="category-count">28 destinations</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon">☕</div>
+            <h3>Coffee Culture</h3>
+            <p class="category-count">32 spots</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon">🍹</div>
+            <h3>Bar Experiences</h3>
+            <p class="category-count">19 venues</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon">🎨</div>
+            <h3>Design & Interiors</h3>
+            <p class="category-count">25 reviews</p>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-icon">📸</div>
+            <h3>Photography</h3>
+            <p class="category-count">56 shots</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Posts Section -->
+    <section class="section posts-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Latest</span>
+          <h2 class="section-title">Recent Adventures</h2>
+        </div>
+        
+        <div class="posts-grid">
+          <article class="post-card">
+            <div class="post-image">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Kyoto streets" loading="lazy">
+              <span class="post-date">Jan 15, 2026</span>
+            </div>
+            <div class="post-content">
+              <div class="post-category">Travel</div>
+              <h3 class="post-title">
+                <a href="#">Walking Through Kyoto's Old Districts at Dawn</a>
+              </h3>
+              <p class="post-excerpt">The quiet before the crowds reveal Kyoto's timeless beauty...</p>
+              <div class="post-footer">
+                <span class="read-time">5 min read</span>
+                <span class="post-author">Alexandra</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-image">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Restaurant setting" loading="lazy">
+              <span class="post-date">Jan 10, 2026</span>
+            </div>
+            <div class="post-content">
+              <div class="post-category">Restaurant</div>
+              <h3 class="post-title">
+                <a href="#">Venice Food Scene: More Than Just Pasta</a>
+              </h3>
+              <p class="post-excerpt">Exploring the hidden trattorias and seafood treasures...</p>
+              <div class="post-footer">
+                <span class="read-time">7 min read</span>
+                <span class="post-author">Alexandra</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-image">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Travel destination" loading="lazy">
+              <span class="post-date">Jan 5, 2026</span>
+            </div>
+            <div class="post-content">
+              <div class="post-category">Travel</div>
+              <h3 class="post-title">
+                <a href="#">The Art of Slow Travel in Portugal</a>
+              </h3>
+              <p class="post-excerpt">Rediscovering the beauty of taking your time...</p>
+              <div class="post-footer">
+                <span class="read-time">6 min read</span>
+                <span class="post-author">Alexandra</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="#" class="btn btn-outline">View All Posts →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+      <div class="container newsletter-content">
+        <div class="newsletter-text">
+          <h2 class="newsletter-title">Join the Journey</h2>
+          <p class="newsletter-description">Get exclusive restaurant recommendations and travel insights delivered to your inbox weekly.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" class="email-input" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="section instagram-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Follow Along</h2>
+        </div>
+        <div class="instagram-grid">
+          <a href="#" class="instagram-item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Instagram photo" loading="lazy">
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Instagram photo" loading="lazy">
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Instagram photo" loading="lazy">
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Instagram photo" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <svg class="logo-icon" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1"/>
+            <circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-width="0.5"/>
+            <line x1="20" y1="4" x2="20" y2="36" stroke="currentColor" stroke-width="1"/>
+            <line x1="4" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="1"/>
+          </svg>
+          <span class="footer-text">Gourmet Journeys</span>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="#featured" class="footer-link">Destinations</a>
+          <a href="#" class="footer-link">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="social-link">📷</a>
+          <a href="#" aria-label="Pinterest" class="social-link">📌</a>
+          <a href="#" aria-label="Email" class="social-link">✉️</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Gourmet Journeys. Crafted with ❤️ in Sydney, Australia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
